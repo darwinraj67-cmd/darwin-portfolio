@@ -1,0 +1,31 @@
+/*---------------------------
+	Fonts & Design Tokens
+----------------------------*/
+
+// fonts
+$base-font-size: 15;
+$base-font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$heading-font: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+
+// refined dark executive palette
+$dark-gray: #11161F;
+$body-color: #CBD5E1;
+$white: #F8FAFC;
+$light: #94A3B8;
+$black: #000000;
+$small-black: #1E293B;
+$cyan: #94A3B8;
+
+$theme-primary-color: #10B981;
+$theme-primary-color-s2: #34D399;
+$theme-primary-color-s3: #38BDF8;
+$bg-color: #0A0E14;
+$bg-color2: #11161F;
+$bg-color3: #0D1219;
+$body-bg-color: #0A0E14;
+$section-bg-color: #0F151E;
+$text-color: #94A3B8;
+$text-light-color: #64748B;
+$heading-color: $white;
+$border-color: rgba(255, 255, 255, 0.08);
+$border-color-s2: rgba(255, 255, 255, 0.14);
