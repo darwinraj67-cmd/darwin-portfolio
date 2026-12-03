@@ -2,7 +2,7 @@
 import React, { Fragment } from 'react';
 import { Dialog, Grid, } from '@mui/material'
 import Contact from './contact';
-import Services from '../../api/service'
+import Services from '../../data/service'
 
 
 const ServiceSingle = ({ maxWidth, open, onClose, title, dImg, sImg1, sImg2, }) => {

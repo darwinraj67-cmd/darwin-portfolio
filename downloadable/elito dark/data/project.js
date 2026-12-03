@@ -1,4 +1,4 @@
-import { caseStudiesData } from '../data/portfolioData';
+import { caseStudiesData } from './portfolioData';
 
 const Projects = caseStudiesData.items;
 

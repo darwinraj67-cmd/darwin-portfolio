@@ -3,7 +3,7 @@ import Slider from "react-slick";
 import { Button } from '@mui/material'
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import blogs from '../../api/blogs'
+import blogs from '../../data/blogs'
 import BlogSingle from "../BlogSingle";
 
 const settings = {

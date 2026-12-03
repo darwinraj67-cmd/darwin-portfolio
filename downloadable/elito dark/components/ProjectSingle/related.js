@@ -1,5 +1,5 @@
 import React from 'react';
-import Projects from '../../api/project'
+import Projects from '../../data/project'
 
 
 const RelatedProject = () => {

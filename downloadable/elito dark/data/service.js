@@ -1,4 +1,4 @@
-import { skillsData } from '../data/portfolioData';
+import { skillsData } from './portfolioData';
 
 const Services = skillsData.items.map((skill, index) => ({
     Id: String(index + 1),
