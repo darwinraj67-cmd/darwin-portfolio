@@ -7,7 +7,7 @@
  */
 
 export const profileData = {
-    name: '[Your Name]',
+    name: 'Darwin Raj',
     brandName: 'YourName',
     brandSuffix: '.',
     title: 'Digital Marketing Specialist',
