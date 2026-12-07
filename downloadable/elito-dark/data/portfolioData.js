@@ -8,7 +8,7 @@
 
 export const profileData = {
     name: 'Darwin Raj',
-    brandName: 'YourName',
+    brandName: 'Darwin Raj',
     brandSuffix: '.',
     title: 'Digital Marketing Specialist',
     availabilityBadge: 'Available for Full-Time Roles & Consulting',
