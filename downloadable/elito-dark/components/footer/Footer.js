@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-scroll';
+import BrandMark from '../BrandMark';
 import { contactData, profileData } from '../../data/portfolioData';
 
 const Footer = () => {
@@ -11,8 +12,9 @@ const Footer = () => {
                 <div className="dm-footer-top">
                     <div>
                         <div className="dm-brand" style={{ marginBottom: '8px' }}>
+                            <BrandMark />
                             <span>
-                                {profileData.name}
+                                {profileData.brandName}
                                 <span className="accent-dot">{profileData.brandSuffix}</span>
                             </span>
                         </div>

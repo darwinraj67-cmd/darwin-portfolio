@@ -10,6 +10,7 @@ export const profileData = {
     name: 'Darwin Raj',
     brandName: 'Darwin Raj',
     brandSuffix: '.',
+    brandLogo: 'images/logo.jpg',
     title: 'Digital Marketing Specialist',
     availabilityBadge: 'Available for Full-Time Roles & Consulting',
     headline: 'Driving Business Growth Through Data-Driven Digital Marketing.',

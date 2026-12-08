@@ -143,7 +143,46 @@ body,
   }
 }
 
-/* Header & Navigation Upgrade */
+/* Shared Brand Logo & Header Upgrade */
+.dm-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: $heading-font;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--dm-text) !important;
+  cursor: pointer;
+
+  .dm-brand-mark {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    overflow: hidden;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(56, 189, 248, 0.16));
+    border: 1px solid rgba(52, 211, 153, 0.45);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #34D399;
+    font-size: 15px;
+    font-weight: 800;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  span.accent-dot {
+    color: #34D399;
+  }
+}
+
 .dm-header {
   position: fixed;
   top: 0;
@@ -168,36 +207,6 @@ body,
     justify-content: space-between;
     height: 78px;
     gap: 24px;
-  }
-
-  .dm-brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    font-family: $heading-font;
-    font-size: 20px;
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    color: var(--dm-text) !important;
-    cursor: pointer;
-
-    .dm-brand-mark {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.2), rgba(56, 189, 248, 0.16));
-      border: 1px solid rgba(52, 211, 153, 0.38);
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      color: #34D399;
-      font-size: 15px;
-      font-weight: 800;
-    }
-
-    span.accent-dot {
-      color: #34D399;
-    }
   }
 
   .dm-nav-links {

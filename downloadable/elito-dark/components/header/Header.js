@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-scroll';
 import MobileMenu from '../MobileMenu/MobileMenu';
+import BrandMark from '../BrandMark';
 import { profileData } from '../../data/portfolioData';
 
 const navItems = [
@@ -13,10 +14,6 @@ const navItems = [
 ];
 
 const Header = ({ isScrolled }) => {
-    const initials = profileData.brandName
-        ? profileData.brandName.slice(0, 2).toUpperCase()
-        : 'DM';
-
     return (
         <header id="header" className={`dm-header ${isScrolled ? 'is-scrolled' : ''}`}>
             <div className="container">
@@ -32,9 +29,7 @@ const Header = ({ isScrolled }) => {
                             duration={500}
                             className="dm-brand"
                         >
-                            <span className="dm-brand-mark" aria-hidden="true">
-                                {initials}
-                            </span>
+                            <BrandMark />
                             <span>
                                 {profileData.brandName}
                                 <span className="accent-dot">{profileData.brandSuffix}</span>
