@@ -307,10 +307,10 @@ export const credentialsData = {
     education: [
         {
             id: 'edu-1',
-            degree: '[Degree / Diploma / Program Name]',
-            institution: '[University or Institution Name]',
-            period: '[Start Year – Graduation Year]',
-            details: '[Optional: Relevant coursework in marketing, analytics, communications, or business.]',
+            degree: 'B.Sc. Visual Communication (Vis.Com)',
+            institution: 'St. Thomas College of Arts and Science',
+            period: '2019 – 2022',
+            details: 'Coursework in visual communication, media design, branding, and digital communications.',
         },
     ],
 };
