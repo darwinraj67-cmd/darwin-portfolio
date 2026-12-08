@@ -320,9 +320,9 @@ export const contactData = {
     heading: "Let's Work Together",
     subheading:
         'Looking for a Digital Marketing Specialist to strengthen your acquisition, SEO, or analytics foundation? Send a message or connect directly.',
-    email: '[your.email@example.com]',
-    phone: '[+XX XXX-XXX-XXXX]',
-    location: '[Your City, Country — Open to Remote]',
+    email: 'darwinaura67@gmail.com',
+    phone: '8825585334',
+    location: 'K.K. Nagar, Chennai 78',
     serviceOptions: [
         'Digital Marketing Strategy',
         'Search Engine Optimization (SEO)',
