@@ -227,7 +227,7 @@ export const caseStudiesData = {
             subTitle: 'Google Analytics • Google Tag Manager',
             client: '[Client / Business Name — Editable Placeholder]',
             timeframe: '[Duration / Year]',
-            pImg: 'images/project/img-2.jpg',
+            pImg: 'images/project/img-4.jpg',
             ps1img: 'images/project-single/img-2.jpg',
             psub1img1: 'images/project-single/p1.jpg',
             psub1img2: 'images/project-single/p2.jpg',
