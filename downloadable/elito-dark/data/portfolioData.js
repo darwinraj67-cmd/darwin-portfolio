@@ -13,9 +13,9 @@ export const profileData = {
     brandLogo: 'images/logo.jpg',
     title: 'Digital Marketing Specialist',
     availabilityBadge: 'Available for Full-Time Roles & Consulting',
-    headline: 'Creative Campaigns Backed by Real Performance Data.',
+    headline: 'Turning Digital Strategies Into Real Business Growth.',
     intro:
-        'I help brands build predictable traffic, lower acquisition costs, and scale conversions using SEO, Google Ads, Meta Ads, and accurate GA4 tracking.',
+        'I help businesses build a powerful online presence through SEO, Google Ads, Meta Ads, and data-driven marketing strategies. Combining creativity with performance analytics to increase visibility, attract the right audience, and deliver measurable results.',
     profileImage: 'images/slider/1.jpg',
     profileImageAlt: 'Digital Marketing Specialist portrait',
     resumeUrl: 'images/cv.jpg',
