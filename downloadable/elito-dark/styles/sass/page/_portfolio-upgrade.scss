@@ -1205,13 +1205,11 @@ body,
 /* Contact Section */
 .dm-contact-wrapper {
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
+  grid-template-columns: 1fr;
+  max-width: 680px;
+  margin: 0 auto;
   gap: 32px;
   align-items: start;
-
-  @media (max-width: 991px) {
-    grid-template-columns: 1fr;
-  }
 }
 
 .dm-contact-card,

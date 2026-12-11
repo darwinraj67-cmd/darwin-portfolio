@@ -1,5 +1,4 @@
 import React from 'react';
-import ContactForm from '../ContactFrom/ContactForm';
 import { contactData } from '../../data/portfolioData';
 
 const ContactArea = () => {
@@ -18,8 +17,7 @@ const ContactArea = () => {
                             Direct Contact
                         </h3>
                         <p style={{ fontSize: '14.5px', color: '#94A3B8', marginBottom: 0 }}>
-                            Prefer email or social? Reach out directly using the channels below or
-                            submit the project inquiry form.
+                            Reach out directly using the contact details or social channels below.
                         </p>
 
                         <div className="dm-contact-info-list">
@@ -81,13 +79,6 @@ const ContactArea = () => {
                                 ))}
                             </div>
                         </div>
-                    </div>
-
-                    <div className="dm-contact-form-card">
-                        <h3 style={{ fontSize: '22px', fontWeight: 700, marginBottom: '20px' }}>
-                            Send a Message
-                        </h3>
-                        <ContactForm />
                     </div>
                 </div>
             </div>
