@@ -29,7 +29,7 @@ const Hero = () => {
                         <div className="dm-hero-cta">
                             <Link
                                 className="dm-btn-primary"
-                                to="portfolio"
+                                to="experience"
                                 spy={true}
                                 smooth={true}
                                 offset={-70}

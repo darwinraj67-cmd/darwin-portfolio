@@ -23,14 +23,16 @@ const About = () => {
                             <p>{aboutData.summary}</p>
                             <p>{aboutData.secondaryParagraph}</p>
 
-                            <div className="dm-pillar-grid">
-                                {aboutData.pillars.map((pillar) => (
-                                    <div className="dm-pillar-item" key={pillar.id}>
-                                        <h4>{pillar.title}</h4>
-                                        <p>{pillar.description}</p>
-                                    </div>
-                                ))}
-                            </div>
+                            {aboutData.pillars && aboutData.pillars.length > 0 && (
+                                <div className="dm-pillar-grid">
+                                    {aboutData.pillars.map((pillar) => (
+                                        <div className="dm-pillar-item" key={pillar.id}>
+                                            <h4>{pillar.title}</h4>
+                                            <p>{pillar.description}</p>
+                                        </div>
+                                    ))}
+                                </div>
+                            )}
                         </div>
                     </div>
                 </div>

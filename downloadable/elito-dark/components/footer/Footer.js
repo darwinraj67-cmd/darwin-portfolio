@@ -1,7 +1,7 @@
 import React from 'react';
 import { Link } from 'react-scroll';
 import BrandMark from '../BrandMark';
-import { contactData, profileData } from '../../data/portfolioData';
+import { contactData, navItems, profileData } from '../../data/portfolioData';
 
 const Footer = () => {
     const year = new Date().getFullYear();
@@ -24,36 +24,13 @@ const Footer = () => {
                     </div>
 
                     <ul className="dm-footer-nav" aria-label="Footer navigation">
-                        <li>
-                            <Link to="home" spy={true} smooth={true} offset={-70} duration={500}>
-                                Home
-                            </Link>
-                        </li>
-                        <li>
-                            <Link to="about" spy={true} smooth={true} offset={-70} duration={500}>
-                                About
-                            </Link>
-                        </li>
-                        <li>
-                            <Link to="service" spy={true} smooth={true} offset={-70} duration={500}>
-                                Skills
-                            </Link>
-                        </li>
-                        <li>
-                            <Link to="portfolio" spy={true} smooth={true} offset={-70} duration={500}>
-                                Case Studies
-                            </Link>
-                        </li>
-                        <li>
-                            <Link to="experience" spy={true} smooth={true} offset={-70} duration={500}>
-                                Experience
-                            </Link>
-                        </li>
-                        <li>
-                            <Link to="contact" spy={true} smooth={true} offset={-70} duration={500}>
-                                Contact
-                            </Link>
-                        </li>
+                        {navItems.map((item) => (
+                            <li key={item.to}>
+                                <Link to={item.to} spy={true} smooth={true} offset={-70} duration={500}>
+                                    {item.label}
+                                </Link>
+                            </li>
+                        ))}
                     </ul>
 
                     <div className="dm-social-row">

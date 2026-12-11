@@ -6,9 +6,7 @@ import ExprienceSec from '../components/Exprience/Exprience';
 import Footer from '../components/footer/Footer';
 import Hero from '../components/hero/hero';
 import Navbar from '../components/Navbar/Navbar';
-import ProjectSection from '../components/ProjectSection/ProjectSection';
 import Scrollbar from '../components/scrollbar/scrollbar';
-import ServiceSection from '../components/ServiceSection/ServiceSection';
 
 export default function Home() {
     return (
@@ -20,8 +18,6 @@ export default function Home() {
                     <main>
                         <Hero />
                         <About />
-                        <ServiceSection />
-                        <ProjectSection />
                         <ExprienceSec />
                         <ContactArea />
                     </main>

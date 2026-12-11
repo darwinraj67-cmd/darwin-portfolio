@@ -1,15 +1,6 @@
 import React, { useState } from 'react';
 import { Link } from 'react-scroll';
-import { profileData } from '../../data/portfolioData';
-
-const defaultNavItems = [
-    { label: 'Home', to: 'home' },
-    { label: 'About', to: 'about' },
-    { label: 'Skills', to: 'service' },
-    { label: 'Case Studies', to: 'portfolio' },
-    { label: 'Experience', to: 'experience' },
-    { label: 'Contact', to: 'contact' },
-];
+import { navItems as defaultNavItems, profileData } from '../../data/portfolioData';
 
 const MobileMenu = ({ navItems = defaultNavItems }) => {
     const [menuActive, setMenuState] = useState(false);

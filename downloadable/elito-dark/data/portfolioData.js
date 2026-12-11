@@ -6,6 +6,13 @@
  * Placeholders marked with [Brackets] indicate fields awaiting your input.
  */
 
+export const navItems = [
+    { label: 'Home', to: 'home' },
+    { label: 'About', to: 'about' },
+    { label: 'Experience', to: 'experience' },
+    { label: 'Contact', to: 'contact' },
+];
+
 export const profileData = {
     name: 'Darwin Raj',
     brandName: 'Darwin Raj',
@@ -20,7 +27,7 @@ export const profileData = {
     profileImageAlt: 'Digital Marketing Specialist portrait',
     resumeUrl: 'images/cv.jpg',
     resumeLabel: 'Download CV',
-    primaryCta: 'View My Projects',
+    primaryCta: 'View Experience',
     secondaryCta: 'Contact Me',
     focusDisciplines: [
         'Paid Search & Social',
@@ -37,26 +44,7 @@ export const aboutData = {
     secondaryParagraph:
         'I combine creativity, strategic thinking, and data-driven insights to create marketing campaigns that connect brands with the right audience. From improving search engine rankings through SEO to managing Google Ads and Meta Ads campaigns, I focus on delivering meaningful digital results.',
     aboutImage: 'images/about.jpg',
-    pillars: [
-        {
-            id: 'analytics',
-            title: 'Analytical Thinking',
-            description:
-                'Turning Google Analytics, Search Console, and campaign data into actionable audience and funnel insights.',
-        },
-        {
-            id: 'creativity',
-            title: 'Creative Positioning',
-            description:
-                'Crafting compelling ad angles, search messaging, and content structures tailored to user intent.',
-        },
-        {
-            id: 'growth',
-            title: 'Full-Funnel Focus',
-            description:
-                'Aligning acquisition channels, tracking accuracy, and conversion paths to support sustainable business growth.',
-        },
-    ],
+    pillars: [],
 };
 
 export const skillsData = {

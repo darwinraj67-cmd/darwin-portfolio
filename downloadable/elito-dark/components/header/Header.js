@@ -2,16 +2,7 @@ import React from 'react';
 import { Link } from 'react-scroll';
 import MobileMenu from '../MobileMenu/MobileMenu';
 import BrandMark from '../BrandMark';
-import { profileData } from '../../data/portfolioData';
-
-const navItems = [
-    { label: 'Home', to: 'home' },
-    { label: 'About', to: 'about' },
-    { label: 'Skills', to: 'service' },
-    { label: 'Case Studies', to: 'portfolio' },
-    { label: 'Experience', to: 'experience' },
-    { label: 'Contact', to: 'contact' },
-];
+import { navItems, profileData } from '../../data/portfolioData';
 
 const Header = ({ isScrolled }) => {
     return (
