@@ -31,11 +31,11 @@ export const profileData = {
 
 export const aboutData = {
     eyebrow: 'About Me',
-    heading: 'Analytical Strategy Meets Creative Execution.',
+    heading: 'Transforming Ideas Into Digital Impact.',
     summary:
-        'I am a Digital Marketing Specialist focused on connecting audience insights, creative messaging, and clean measurement to help businesses grow online. From structuring search and paid social campaigns to configuring reliable analytics tracking, I approach every channel with curiosity, clarity, and accountability.',
+        'I am a passionate Digital Marketing Specialist focused on helping businesses build a strong online presence and achieve measurable growth.',
     secondaryParagraph:
-        'Whether auditing search visibility, testing ad creative and landing page messaging, or mapping conversion events in Google Tag Manager and Google Analytics, my goal is simple: turn marketing data into clear, repeatable growth decisions.',
+        'I combine creativity, strategic thinking, and data-driven insights to create marketing campaigns that connect brands with the right audience. From improving search engine rankings through SEO to managing Google Ads and Meta Ads campaigns, I focus on delivering meaningful digital results.',
     aboutImage: 'images/about.jpg',
     pillars: [
         {
