@@ -4,6 +4,8 @@ import { credentialsData } from '../../data/portfolioData';
 
 const ExprienceSec = () => {
     const [activeCertificate, setActiveCertificate] = useState(null);
+    const brands = credentialsData.brands || [];
+    const marqueeGroup = [...brands, ...brands, ...brands];
     return (
         <section className="dm-section" id="experience">
             <div className="container">
@@ -99,6 +101,37 @@ const ExprienceSec = () => {
                         </div>
                     </div>
                 </div>
+
+                {brands.length > 0 && (
+                    <div className="dm-brands-panel">
+                        <div className="dm-panel-title">
+                            <h3>Brands I&apos;ve Worked With</h3>
+                            <span>Client Collaborations</span>
+                        </div>
+
+                        <div className="dm-brand-marquee" aria-label="Brands worked with">
+                            <div className="dm-brand-marquee-track">
+                                {[0, 1].map((loopIndex) => (
+                                    <div
+                                        className="dm-brand-marquee-group"
+                                        key={loopIndex}
+                                        aria-hidden={loopIndex === 1}
+                                    >
+                                        {marqueeGroup.map((brand, idx) => (
+                                            <div
+                                                key={`${loopIndex}-${brand.id}-${idx}`}
+                                                className={`dm-brand-logo-card dm-brand-logo-card--${brand.surface || 'dark'}`}
+                                                title={brand.name}
+                                            >
+                                                <img src={brand.logo} alt={brand.name} />
+                                            </div>
+                                        ))}
+                                    </div>
+                                ))}
+                            </div>
+                        </div>
+                    </div>
+                )}
             </div>
 
             <Dialog

@@ -289,6 +289,20 @@ export const credentialsData = {
             details: 'Coursework in visual communication, media design, branding, and digital communications.',
         },
     ],
+    brands: [
+        {
+            id: 'brand-arun-plastics',
+            name: 'Arun Plastics — Sign Boards & Printing',
+            logo: 'images/brands/arun-plastics.jpg',
+            surface: 'dark',
+        },
+        {
+            id: 'brand-bakers-table',
+            name: "The Baker's Table",
+            logo: 'images/brands/the-bakers-table.jpg',
+            surface: 'light',
+        },
+    ],
 };
 
 export const contactData = {
