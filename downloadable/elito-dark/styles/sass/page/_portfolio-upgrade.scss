@@ -1138,6 +1138,67 @@ body,
       font-size: 13px;
       color: var(--dm-text-secondary);
     }
+
+    .dm-cert-preview {
+      position: relative;
+      display: block;
+      width: 100%;
+      margin-top: 14px;
+      padding: 0;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(52, 211, 153, 0.25);
+      background: #0A0E14;
+      cursor: pointer;
+      transition: border-color 0.25s ease, transform 0.25s ease;
+
+      &:hover {
+        border-color: rgba(52, 211, 153, 0.6);
+        transform: translateY(-2px);
+
+        .dm-cert-preview-badge {
+          background: rgba(16, 185, 129, 0.92);
+          color: #06281E;
+        }
+      }
+
+      img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .dm-cert-preview-badge {
+        position: absolute;
+        right: 10px;
+        bottom: 10px;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 5px 10px;
+        border-radius: 999px;
+        background: rgba(10, 14, 20, 0.85);
+        border: 1px solid rgba(52, 211, 153, 0.4);
+        color: #E2E8F0;
+        font-size: 11.5px;
+        font-weight: 600;
+        transition: background-color 0.2s ease, color 0.2s ease;
+      }
+    }
+  }
+}
+
+.dm-cert-modal-frame {
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid var(--dm-border);
+  background: #0A0E14;
+
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
   }
 }
 

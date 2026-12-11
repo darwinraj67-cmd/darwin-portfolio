@@ -272,23 +272,11 @@ export const credentialsData = {
     certifications: [
         {
             id: 'cert-1',
-            title: '[Certification Title — e.g., Google Ads Search / GA4 Certification]',
-            issuer: '[Issuing Organization — e.g., Google Skillshop]',
-            date: '[Year / Status — Editable]',
-            credentialUrl: '',
-        },
-        {
-            id: 'cert-2',
-            title: '[Certification Title — e.g., Meta Certified Digital Marketing Associate]',
-            issuer: '[Issuing Organization — e.g., Meta Blueprint / HubSpot / Coursera]',
-            date: '[Year / Status — Editable]',
-            credentialUrl: '',
-        },
-        {
-            id: 'cert-3',
-            title: '[Additional Certification or Coursework]',
-            issuer: '[Issuing Organization]',
-            date: '[Year / Status — Editable]',
+            title: 'Digital Marketing Course',
+            issuer: 'SLA Institute',
+            date: 'Completed',
+            description: 'Completed Digital Marketing certification training at SLA Institute.',
+            certificateImage: 'images/certificates/sla-certificate.png',
             credentialUrl: '',
         },
     ],

@@ -1,7 +1,9 @@
-import React from 'react';
+import React, { useState } from 'react';
+import { Dialog } from '@mui/material';
 import { credentialsData } from '../../data/portfolioData';
 
 const ExprienceSec = () => {
+    const [activeCertificate, setActiveCertificate] = useState(null);
     return (
         <section className="dm-section" id="experience">
             <div className="container">
@@ -50,6 +52,28 @@ const ExprienceSec = () => {
                                         <span>{cert.issuer}</span>
                                         <span>{cert.date}</span>
                                     </div>
+                                    {cert.description && (
+                                        <p style={{ fontSize: '13px', color: '#94A3B8', marginTop: '8px', marginBottom: 0 }}>
+                                            {cert.description}
+                                        </p>
+                                    )}
+                                    {cert.certificateImage && (
+                                        <button
+                                            type="button"
+                                            className="dm-cert-preview"
+                                            onClick={() => setActiveCertificate(cert)}
+                                            aria-label={`View ${cert.title} certificate`}
+                                        >
+                                            <img
+                                                src={cert.certificateImage}
+                                                alt={`${cert.title} — ${cert.issuer} certificate`}
+                                            />
+                                            <span className="dm-cert-preview-badge">
+                                                <i className="ti-fullscreen" aria-hidden="true" />
+                                                <span>View Certificate</span>
+                                            </span>
+                                        </button>
+                                    )}
                                 </div>
                             ))}
                         </div>
@@ -76,6 +100,40 @@ const ExprienceSec = () => {
                     </div>
                 </div>
             </div>
+
+            <Dialog
+                open={Boolean(activeCertificate)}
+                onClose={() => setActiveCertificate(null)}
+                className="dm-case-modal"
+                maxWidth="md"
+                fullWidth
+                aria-labelledby="certificate-dialog-title"
+            >
+                {activeCertificate && (
+                    <div className="dm-modal-inner">
+                        <button
+                            type="button"
+                            className="dm-modal-close"
+                            onClick={() => setActiveCertificate(null)}
+                            aria-label="Close certificate preview"
+                        >
+                            <i className="fa fa-close" aria-hidden="true" />
+                        </button>
+                        <div className="dm-section-header mb-3">
+                            <span className="dm-eyebrow">{activeCertificate.issuer}</span>
+                            <h2 id="certificate-dialog-title" style={{ fontSize: '24px' }}>
+                                {activeCertificate.title}
+                            </h2>
+                        </div>
+                        <div className="dm-cert-modal-frame">
+                            <img
+                                src={activeCertificate.certificateImage}
+                                alt={`${activeCertificate.title} — ${activeCertificate.issuer} certificate`}
+                            />
+                        </div>
+                    </div>
+                )}
+            </Dialog>
         </section>
     );
 };
