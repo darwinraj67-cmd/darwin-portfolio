@@ -324,6 +324,6 @@ export const contactData = {
     socials: [
         { name: 'LinkedIn', url: 'https://linkedin.com', iconClass: 'ti-linkedin' },
         { name: 'Twitter / X', url: 'https://x.com', iconClass: 'ti-twitter-alt' },
-        { name: 'Instagram', url: 'https://instagram.com', iconClass: 'ti-instagram' },
+        { name: 'Instagram', url: 'https://www.instagram.com/darwinraj670?cnvx=MnV1YjZwdXplMjdv', iconClass: 'ti-instagram' },
     ],
 };
