@@ -325,5 +325,6 @@ export const contactData = {
         { name: 'LinkedIn', url: 'https://linkedin.com', iconClass: 'ti-linkedin' },
         { name: 'Twitter / X', url: 'https://x.com', iconClass: 'ti-twitter-alt' },
         { name: 'Instagram', url: 'https://www.instagram.com/darwinraj670?cnvx=MnV1YjZwdXplMjdv', iconClass: 'ti-instagram' },
+        { name: 'WhatsApp', url: 'https://wa.me/918825585334', iconClass: 'fa fa-whatsapp' },
     ],
 };
