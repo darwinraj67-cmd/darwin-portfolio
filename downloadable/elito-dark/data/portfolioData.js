@@ -242,30 +242,18 @@ export const credentialsData = {
     eyebrow: 'Background & Credentials',
     heading: 'Experience, Certifications & Education',
     subheading:
-        'Structured sections ready for your verified career timeline, internships, professional certifications, and academic background.',
+        'Practical digital marketing training, internship experience, certifications, and academic background.',
     experience: [
         {
             id: 'exp-1',
-            period: '[Start Date – End Date / Present]',
-            role: '[Digital Marketing Role Title — e.g., Digital Marketing Specialist]',
-            organization: '[Company or Agency Name]',
-            location: '[City, Country or Remote]',
+            period: '10.11.26 – 10.12.26',
+            role: 'Digital Marketing Intern (3-Month Course & Internship)',
+            organization: 'SLA Institute',
+            location: 'Chennai',
             logo: 'images/work/1.png',
             highlights: [
-                '[Editable Responsibility: Describe campaigns managed across Google Ads, Meta Ads, or SEO.]',
-                '[Editable Responsibility: Describe analytics, GTM tracking, or reporting contributions.]',
-            ],
-        },
-        {
-            id: 'exp-2',
-            period: '[Start Date – End Date]',
-            role: '[Internship or Previous Role — e.g., Digital Marketing Intern]',
-            organization: '[Company or Organization Name]',
-            location: '[City, Country or Remote]',
-            logo: 'images/work/2.png',
-            highlights: [
-                '[Editable Responsibility: Outline keyword research, content optimization, or paid media support.]',
-                '[Editable Responsibility: Outline collaboration with creative or growth teams.]',
+                'Completed a 3-month Digital Marketing course combined with hands-on internship training from 10.11.26 to 10.12.26.',
+                'Worked on SEO fundamentals, Google Ads, Meta Ads campaign setup, keyword research, and performance analytics.',
             ],
         },
     ],
