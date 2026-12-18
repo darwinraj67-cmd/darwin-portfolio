@@ -11,6 +11,7 @@ export const navItems = [
     { label: 'About', to: 'about' },
     { label: 'Experience', to: 'experience' },
     { label: 'Meta Projects', to: 'projects' },
+    { label: 'Google Ads', to: 'google-ads-projects' },
     { label: 'Contact', to: 'contact' },
 ];
 
@@ -338,6 +339,42 @@ export const metaProjectsData = {
                 '422 Form Leads (₹170.25 CPL) on Leads Conversion campaign (319,266 reach)',
                 '872 Form Leads (₹75.62 CPL) on Non-IT to IT campaign & 1,975 Insta Profile Visits (₹1.69/visit)',
             ],
+        },
+    ],
+};
+
+export const googleAdsProjectsData = {
+    eyebrow: 'Projects',
+    heading: 'Google Ads Projects',
+    subheading:
+        'Search, keyword targeting, and conversion performance campaigns managed in Google Ads across IT training & course lead funnels.',
+    items: [
+        {
+            id: 'gads-1',
+            tag: 'Keyword Targeting',
+            platform: 'Google Ads • Nov 18 – 30, 2026',
+            title: 'Phrase-Match Search Keywords & Ad Group Mapping',
+            image: 'images/google-ads-projects/google-ads-keywords.jpg',
+            description:
+                'Structured high-intent phrase-match keywords across Digital Marketing, Python, Cloud & AWS, Java, and Data Analytics ad groups.',
+        },
+        {
+            id: 'gads-2',
+            tag: 'Search & Video Ads',
+            platform: 'Google Ads • Responsive Search & Demand Gen',
+            title: 'Responsive Search Ads & Demand Gen Ad Strength',
+            image: 'images/google-ads-projects/google-ads-ads.jpg',
+            description:
+                'Built Responsive Search Ads (softlogicsys.in, slainstitute.com/digital/marketing) and Demand Gen video creatives with Good/Average ad strength.',
+        },
+        {
+            id: 'gads-3',
+            tag: 'Campaign Overview',
+            platform: 'Google Ads • Nov 18 – 30, 2026',
+            title: 'Account Performance: 2.87K Conversions at ₹13.27 Cost/Conv.',
+            image: 'images/google-ads-projects/google-ads-overview.jpg',
+            description:
+                'Achieved 2.87K conversions at ₹5.73 Avg. CPC and ₹13.27 Cost per conversion across ₹38.1K total spend.',
         },
     ],
 };

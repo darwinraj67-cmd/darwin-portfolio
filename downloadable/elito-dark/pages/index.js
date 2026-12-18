@@ -7,7 +7,9 @@ import Footer from '../components/footer/Footer';
 import Hero from '../components/hero/hero';
 import MetaProjects from '../components/MetaProjects/MetaProjects';
 import Navbar from '../components/Navbar/Navbar';
+import ProjectCarousel from '../components/ProjectCarousel/ProjectCarousel';
 import Scrollbar from '../components/scrollbar/scrollbar';
+import { googleAdsProjectsData } from '../data/portfolioData';
 
 export default function Home() {
     return (
@@ -21,6 +23,11 @@ export default function Home() {
                         <About />
                         <ExprienceSec />
                         <MetaProjects />
+                        <ProjectCarousel
+                            id="google-ads-projects"
+                            sectionClassName="dm-section"
+                            data={googleAdsProjectsData}
+                        />
                         <ContactArea />
                     </main>
                     <Footer />
