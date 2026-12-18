@@ -5,6 +5,7 @@ import ContactArea from '../components/ContactArea';
 import ExprienceSec from '../components/Exprience/Exprience';
 import Footer from '../components/footer/Footer';
 import Hero from '../components/hero/hero';
+import MetaProjects from '../components/MetaProjects/MetaProjects';
 import Navbar from '../components/Navbar/Navbar';
 import Scrollbar from '../components/scrollbar/scrollbar';
 
@@ -19,6 +20,7 @@ export default function Home() {
                         <Hero />
                         <About />
                         <ExprienceSec />
+                        <MetaProjects />
                         <ContactArea />
                     </main>
                     <Footer />

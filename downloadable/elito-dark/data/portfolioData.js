@@ -10,6 +10,7 @@ export const navItems = [
     { label: 'Home', to: 'home' },
     { label: 'About', to: 'about' },
     { label: 'Experience', to: 'experience' },
+    { label: 'Meta Projects', to: 'projects' },
     { label: 'Contact', to: 'contact' },
 ];
 
@@ -289,6 +290,54 @@ export const credentialsData = {
             name: "The Baker's Table",
             logo: 'images/brands/the-bakers-table.jpg',
             surface: 'light',
+        },
+    ],
+};
+
+export const metaProjectsData = {
+    eyebrow: 'Projects',
+    heading: 'Meta Projects',
+    subheading:
+        'Hands-on Meta Ads Manager campaigns executed during my internship at SLA Institute — covering lead generation ads, creative setup, and live campaign performance.',
+    items: [
+        {
+            id: 'meta-1',
+            tag: 'Instant Form Ads',
+            platform: 'Meta Ads Manager • Facebook & Instagram',
+            title: 'SLA Institute — High-Intent Lead Form Creatives',
+            image: 'images/meta-projects/meta-instant-form.jpg',
+            description:
+                'Configured and launched conversion-focused Instant Form creatives across Facebook and Instagram placements for SLA Institute programs (DM, CCNA, Gen AI & Prompt Engineering).',
+            highlights: [
+                'DM conversion high-reach creative & Instant Form destination setup',
+                'Cross-placement delivery across Facebook & Instagram feeds',
+            ],
+        },
+        {
+            id: 'meta-2',
+            tag: 'Ad Setup & Creative',
+            platform: 'Meta Ads Manager • @slainstitute_official',
+            title: 'Leads Conversion Campaign — Video & Reel Ad Setup',
+            image: 'images/meta-projects/meta-ad-setup.jpg',
+            description:
+                'Structured campaign, ad set, and creative levels under the "Leads Conversion campaign 21/11/26" targeting interested digital marketing audiences.',
+            highlights: [
+                'Audience segmentation: DM - Interested Audience & course-specific ad sets',
+                'Multi-placement single video creative with "Apply now" CTA',
+            ],
+        },
+        {
+            id: 'meta-3',
+            tag: 'Campaign Results',
+            platform: 'Meta Ads Manager • 1 Dec – 15 Dec 2026',
+            title: 'Live Lead Generation & Reach Performance Dashboard',
+            image: 'images/meta-projects/meta-campaign-results.jpg',
+            description:
+                'Tracked live campaign delivery, reach, frequency, cost per lead, and spend optimization across multiple active Meta lead generation and traffic campaigns.',
+            highlights: [
+                '422 Form Leads (₹170.25 CPL) on Leads Conversion campaign (319,266 reach)',
+                '872 Form Leads (₹75.62 CPL) on Non-IT to IT campaign & 1,975 Insta Profile Visits (₹1.69/visit)',
+            ],
         },
     ],
 };

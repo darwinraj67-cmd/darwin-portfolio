@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Dialog } from '@mui/material';
 import { credentialsData } from '../../data/portfolioData';
+import ImagePreviewModal from '../ImagePreviewModal';
 
 const ExprienceSec = () => {
     const [activeCertificate, setActiveCertificate] = useState(null);
@@ -134,39 +134,18 @@ const ExprienceSec = () => {
                 )}
             </div>
 
-            <Dialog
+            <ImagePreviewModal
                 open={Boolean(activeCertificate)}
                 onClose={() => setActiveCertificate(null)}
-                className="dm-case-modal"
-                maxWidth="md"
-                fullWidth
-                aria-labelledby="certificate-dialog-title"
-            >
-                {activeCertificate && (
-                    <div className="dm-modal-inner">
-                        <button
-                            type="button"
-                            className="dm-modal-close"
-                            onClick={() => setActiveCertificate(null)}
-                            aria-label="Close certificate preview"
-                        >
-                            <i className="fa fa-close" aria-hidden="true" />
-                        </button>
-                        <div className="dm-section-header mb-3">
-                            <span className="dm-eyebrow">{activeCertificate.issuer}</span>
-                            <h2 id="certificate-dialog-title" style={{ fontSize: '24px' }}>
-                                {activeCertificate.title}
-                            </h2>
-                        </div>
-                        <div className="dm-cert-modal-frame">
-                            <img
-                                src={activeCertificate.certificateImage}
-                                alt={`${activeCertificate.title} — ${activeCertificate.issuer} certificate`}
-                            />
-                        </div>
-                    </div>
-                )}
-            </Dialog>
+                eyebrow={activeCertificate ? activeCertificate.issuer : ''}
+                title={activeCertificate ? activeCertificate.title : ''}
+                imageSrc={activeCertificate ? activeCertificate.certificateImage : ''}
+                imageAlt={
+                    activeCertificate
+                        ? `${activeCertificate.title} — ${activeCertificate.issuer} certificate`
+                        : ''
+                }
+            />
         </section>
     );
 };

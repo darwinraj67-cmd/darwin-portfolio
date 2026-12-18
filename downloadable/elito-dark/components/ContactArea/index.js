@@ -3,7 +3,7 @@ import { contactData } from '../../data/portfolioData';
 
 const ContactArea = () => {
     return (
-        <section className="dm-section dm-section--alt" id="contact">
+        <section className="dm-section" id="contact">
             <div className="container">
                 <div className="dm-section-header dm-section-header--center">
                     <span className="dm-eyebrow">{contactData.eyebrow}</span>
