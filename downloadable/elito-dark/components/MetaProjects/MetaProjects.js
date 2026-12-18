@@ -1,61 +1,123 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
+import Slider from 'react-slick';
 import { metaProjectsData } from '../../data/portfolioData';
 import ImagePreviewModal from '../ImagePreviewModal';
 
 const MetaProjects = () => {
-    const [activeProject, setActiveProject] = useState(null);
+    const sliderRef = useRef(null);
+    const [activeIndex, setActiveIndex] = useState(0);
+    const [modalProject, setModalProject] = useState(null);
+
+    const items = metaProjectsData.items || [];
+    const currentItem = items[activeIndex] || items[0];
+
+    const sliderSettings = {
+        dots: false,
+        arrows: false,
+        infinite: true,
+        speed: 420,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        swipe: true,
+        swipeToSlide: true,
+        draggable: true,
+        touchThreshold: 8,
+        afterChange: (index) => setActiveIndex(index),
+    };
 
     return (
         <section className="dm-section dm-section--alt" id="projects">
             <div className="container">
-                <div className="dm-section-header">
+                <div className="dm-section-header dm-section-header--center">
                     <span className="dm-eyebrow">{metaProjectsData.eyebrow}</span>
                     <h2>{metaProjectsData.heading}</h2>
                     <p>{metaProjectsData.subheading}</p>
                 </div>
 
-                <div className="dm-meta-projects-grid">
-                    {metaProjectsData.items.map((item) => (
-                        <article className="dm-meta-card" key={item.id}>
-                            <button
-                                type="button"
-                                className="dm-meta-thumb"
-                                onClick={() => setActiveProject(item)}
-                                aria-label={`View full screenshot for ${item.title}`}
-                            >
-                                <img src={item.image} alt={item.title} />
-                                <span className="dm-case-category">{item.tag}</span>
-                                <span className="dm-cert-preview-badge">
-                                    <i className="ti-fullscreen" aria-hidden="true" />
-                                    <span>View Full Screenshot</span>
+                {currentItem && (
+                    <div className="dm-meta-single-box">
+                        <div className="dm-meta-box-top">
+                            <div className="dm-meta-box-badges">
+                                <span className="dm-meta-tag-pill">{currentItem.tag}</span>
+                                <span className="dm-meta-counter">
+                                    {activeIndex + 1} / {items.length}
                                 </span>
-                            </button>
-
-                            <div className="dm-meta-body">
-                                <span className="dm-meta-platform">{item.platform}</span>
-                                <h3>{item.title}</h3>
-                                <p>{item.description}</p>
-                                {item.highlights && item.highlights.length > 0 && (
-                                    <ul className="dm-meta-highlights">
-                                        {item.highlights.map((point, idx) => (
-                                            <li key={idx}>{point}</li>
-                                        ))}
-                                    </ul>
-                                )}
                             </div>
-                        </article>
-                    ))}
-                </div>
+
+                            <div className="dm-meta-box-actions">
+                                <button
+                                    type="button"
+                                    className="dm-meta-zoom-btn"
+                                    onClick={() => setModalProject(currentItem)}
+                                    aria-label={`View full screenshot for ${currentItem.title}`}
+                                >
+                                    <i className="ti-fullscreen" aria-hidden="true" />
+                                    <span>Zoom</span>
+                                </button>
+                                <button
+                                    type="button"
+                                    className="dm-meta-arrow-btn"
+                                    onClick={() => sliderRef.current && sliderRef.current.slickPrev()}
+                                    aria-label="Previous Meta project image"
+                                >
+                                    <i className="ti-angle-left" aria-hidden="true" />
+                                </button>
+                                <button
+                                    type="button"
+                                    className="dm-meta-arrow-btn"
+                                    onClick={() => sliderRef.current && sliderRef.current.slickNext()}
+                                    aria-label="Next Meta project image"
+                                >
+                                    <i className="ti-angle-right" aria-hidden="true" />
+                                </button>
+                            </div>
+                        </div>
+
+                        <div className="dm-meta-slider-wrap">
+                            <Slider ref={sliderRef} {...sliderSettings}>
+                                {items.map((item) => (
+                                    <div key={item.id}>
+                                        <div className="dm-meta-slide-frame">
+                                            <img src={item.image} alt={item.title} draggable={false} />
+                                        </div>
+                                    </div>
+                                ))}
+                            </Slider>
+                        </div>
+
+                        <div className="dm-meta-box-footer">
+                            <div className="dm-meta-box-info">
+                                <span className="dm-meta-platform">{currentItem.platform}</span>
+                                <h3>{currentItem.title}</h3>
+                                <p>{currentItem.description}</p>
+                            </div>
+
+                            <div className="dm-meta-dots" role="tablist" aria-label="Select Meta project screenshot">
+                                {items.map((item, idx) => (
+                                    <button
+                                        key={item.id}
+                                        type="button"
+                                        role="tab"
+                                        aria-selected={idx === activeIndex}
+                                        aria-label={`Show ${item.title}`}
+                                        className={`dm-meta-dot ${idx === activeIndex ? 'active' : ''}`}
+                                        onClick={() => sliderRef.current && sliderRef.current.slickGoTo(idx)}
+                                    />
+                                ))}
+                            </div>
+                        </div>
+                    </div>
+                )}
             </div>
 
             <ImagePreviewModal
-                open={Boolean(activeProject)}
-                onClose={() => setActiveProject(null)}
-                eyebrow={activeProject ? activeProject.tag : ''}
-                title={activeProject ? activeProject.title : ''}
-                imageSrc={activeProject ? activeProject.image : ''}
-                imageAlt={activeProject ? activeProject.title : ''}
-                caption={activeProject ? activeProject.description : ''}
+                open={Boolean(modalProject)}
+                onClose={() => setModalProject(null)}
+                eyebrow={modalProject ? modalProject.tag : ''}
+                title={modalProject ? modalProject.title : ''}
+                imageSrc={modalProject ? modalProject.image : ''}
+                imageAlt={modalProject ? modalProject.title : ''}
+                caption={modalProject ? modalProject.description : ''}
                 maxWidth="lg"
             />
         </section>
