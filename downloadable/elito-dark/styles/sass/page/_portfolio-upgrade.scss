@@ -676,6 +676,11 @@ body,
   gap: 10px;
   margin-bottom: 36px;
 
+  &.dm-filter-bar--center {
+    justify-content: center;
+    margin-bottom: 26px;
+  }
+
   .dm-filter-btn {
     padding: 9px 18px;
     border-radius: 999px;
@@ -1275,6 +1280,10 @@ body,
 
   &:active {
     cursor: grabbing;
+  }
+
+  &.is-single {
+    cursor: default;
   }
 }
 

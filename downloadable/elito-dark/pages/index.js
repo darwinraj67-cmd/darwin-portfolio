@@ -5,11 +5,10 @@ import ContactArea from '../components/ContactArea';
 import ExprienceSec from '../components/Exprience/Exprience';
 import Footer from '../components/footer/Footer';
 import Hero from '../components/hero/hero';
-import MetaProjects from '../components/MetaProjects/MetaProjects';
 import Navbar from '../components/Navbar/Navbar';
 import ProjectCarousel from '../components/ProjectCarousel/ProjectCarousel';
 import Scrollbar from '../components/scrollbar/scrollbar';
-import { googleAdsProjectsData } from '../data/portfolioData';
+import { projectsShowcaseData } from '../data/portfolioData';
 
 export default function Home() {
     return (
@@ -22,11 +21,10 @@ export default function Home() {
                         <Hero />
                         <About />
                         <ExprienceSec />
-                        <MetaProjects />
                         <ProjectCarousel
-                            id="google-ads-projects"
-                            sectionClassName="dm-section"
-                            data={googleAdsProjectsData}
+                            id="projects"
+                            sectionClassName="dm-section dm-section--alt"
+                            data={projectsShowcaseData}
                         />
                         <ContactArea />
                     </main>

@@ -10,8 +10,7 @@ export const navItems = [
     { label: 'Home', to: 'home' },
     { label: 'About', to: 'about' },
     { label: 'Experience', to: 'experience' },
-    { label: 'Meta Projects', to: 'projects' },
-    { label: 'Google Ads', to: 'google-ads-projects' },
+    { label: 'Projects', to: 'projects' },
     { label: 'Contact', to: 'contact' },
 ];
 
@@ -295,63 +294,47 @@ export const credentialsData = {
     ],
 };
 
-export const metaProjectsData = {
-    eyebrow: 'Projects',
-    heading: 'Meta Projects',
+export const projectsShowcaseData = {
+    eyebrow: 'Selected Work',
+    heading: 'Projects',
     subheading:
-        'Hands-on Meta Ads Manager campaigns executed during my internship at SLA Institute — covering lead generation ads, creative setup, and live campaign performance.',
+        'Hands-on Meta Ads, Google Ads, and Performance Analytics campaigns executed during my internship at SLA Institute.',
+    categories: ['All', 'Meta Ads', 'Google Ads', 'Performance Analytics'],
     items: [
         {
             id: 'meta-1',
-            tag: 'Instant Form Ads',
+            category: 'Meta Ads',
+            tag: 'Meta Ads • Instant Form',
             platform: 'Meta Ads Manager • Facebook & Instagram',
             title: 'SLA Institute — High-Intent Lead Form Creatives',
             image: 'images/meta-projects/meta-instant-form.jpg',
             description:
                 'Configured and launched conversion-focused Instant Form creatives across Facebook and Instagram placements for SLA Institute programs (DM, CCNA, Gen AI & Prompt Engineering).',
-            highlights: [
-                'DM conversion high-reach creative & Instant Form destination setup',
-                'Cross-placement delivery across Facebook & Instagram feeds',
-            ],
         },
         {
             id: 'meta-2',
-            tag: 'Ad Setup & Creative',
+            category: 'Meta Ads',
+            tag: 'Meta Ads • Setup & Creative',
             platform: 'Meta Ads Manager • @slainstitute_official',
             title: 'Leads Conversion Campaign — Video & Reel Ad Setup',
             image: 'images/meta-projects/meta-ad-setup.jpg',
             description:
-                'Structured campaign, ad set, and creative levels under the "Leads Conversion campaign 21/11/26" targeting interested digital marketing audiences.',
-            highlights: [
-                'Audience segmentation: DM - Interested Audience & course-specific ad sets',
-                'Multi-placement single video creative with "Apply now" CTA',
-            ],
+                'Structured campaign, ad set, and creative levels under "Leads Conversion campaign 21/11/26" targeting interested digital marketing audiences.',
         },
         {
             id: 'meta-3',
-            tag: 'Campaign Results',
+            category: 'Meta Ads',
+            tag: 'Meta Ads • Results',
             platform: 'Meta Ads Manager • 1 Dec – 15 Dec 2026',
             title: 'Live Lead Generation & Reach Performance Dashboard',
             image: 'images/meta-projects/meta-campaign-results.jpg',
             description:
-                'Tracked live campaign delivery, reach, frequency, cost per lead, and spend optimization across multiple active Meta lead generation and traffic campaigns.',
-            highlights: [
-                '422 Form Leads (₹170.25 CPL) on Leads Conversion campaign (319,266 reach)',
-                '872 Form Leads (₹75.62 CPL) on Non-IT to IT campaign & 1,975 Insta Profile Visits (₹1.69/visit)',
-            ],
+                'Delivered 422 Form Leads (₹170.25 CPL) on Leads Conversion, 872 Form Leads (₹75.62 CPL) on Non-IT to IT, and 1,975 Instagram profile visits (₹1.69/visit).',
         },
-    ],
-};
-
-export const googleAdsProjectsData = {
-    eyebrow: 'Projects',
-    heading: 'Google Ads Projects',
-    subheading:
-        'Search, keyword targeting, and conversion performance campaigns managed in Google Ads across IT training & course lead funnels.',
-    items: [
         {
             id: 'gads-1',
-            tag: 'Keyword Targeting',
+            category: 'Google Ads',
+            tag: 'Google Ads • Keywords',
             platform: 'Google Ads • Nov 18 – 30, 2026',
             title: 'Phrase-Match Search Keywords & Ad Group Mapping',
             image: 'images/google-ads-projects/google-ads-keywords.jpg',
@@ -360,7 +343,8 @@ export const googleAdsProjectsData = {
         },
         {
             id: 'gads-2',
-            tag: 'Search & Video Ads',
+            category: 'Google Ads',
+            tag: 'Google Ads • Search & Video',
             platform: 'Google Ads • Responsive Search & Demand Gen',
             title: 'Responsive Search Ads & Demand Gen Ad Strength',
             image: 'images/google-ads-projects/google-ads-ads.jpg',
@@ -369,12 +353,23 @@ export const googleAdsProjectsData = {
         },
         {
             id: 'gads-3',
-            tag: 'Campaign Overview',
+            category: 'Google Ads',
+            tag: 'Google Ads • Overview',
             platform: 'Google Ads • Nov 18 – 30, 2026',
             title: 'Account Performance: 2.87K Conversions at ₹13.27 Cost/Conv.',
             image: 'images/google-ads-projects/google-ads-overview.jpg',
             description:
                 'Achieved 2.87K conversions at ₹5.73 Avg. CPC and ₹13.27 Cost per conversion across ₹38.1K total spend.',
+        },
+        {
+            id: 'perf-1',
+            category: 'Performance Analytics',
+            tag: 'Performance Analytics',
+            platform: 'Google Search Console • 6 Months (6/13/26 – 12/5/26)',
+            title: 'Organic Search Performance: 20.7K Clicks & 2.1M Impressions',
+            image: 'images/analytics-projects/gsc-performance.jpg',
+            description:
+                'Tracked 6-month organic search performance for slainstitute.com across 20.7K total clicks, 2.1M impressions, 1% average CTR, and 18.2 average position.',
         },
     ],
 };
