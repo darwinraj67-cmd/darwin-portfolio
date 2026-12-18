@@ -48,7 +48,7 @@ const Header = ({ isScrolled }) => {
                     <div className="dm-nav-actions">
                         <a
                             className="dm-resume-btn"
-                            download="Digital-Marketing-Resume"
+                            download={profileData.resumeFileName}
                             href={profileData.resumeUrl}
                         >
                             <i className="ti-download" aria-hidden="true" />

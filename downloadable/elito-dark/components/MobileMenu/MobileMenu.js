@@ -41,7 +41,7 @@ const MobileMenu = ({ navItems = defaultNavItems }) => {
                     <li className="mt-3 px-3">
                         <a
                             className="dm-btn-primary w-100"
-                            download="Digital-Marketing-Resume"
+                            download={profileData.resumeFileName}
                             href={profileData.resumeUrl}
                             onClick={closeMenu}
                         >
