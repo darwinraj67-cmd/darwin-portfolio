@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { credentialsData } from '../../data/portfolioData';
 import ImagePreviewModal from '../ImagePreviewModal';
+import LinkedText from '../LinkedText';
 
 const ExprienceSec = () => {
     const [activeCertificate, setActiveCertificate] = useState(null);
@@ -28,7 +29,7 @@ const ExprienceSec = () => {
                                     <span className="dm-exp-period">{item.period}</span>
                                     <h4>{item.role}</h4>
                                     <p className="dm-exp-org">
-                                        {item.organization} — {item.location}
+                                        <LinkedText text={item.organization} /> — {item.location}
                                     </p>
                                     <ul>
                                         {item.highlights.map((bullet, idx) => (
@@ -51,12 +52,14 @@ const ExprienceSec = () => {
                                 <div className="dm-cert-item" key={cert.id}>
                                     <h4>{cert.title}</h4>
                                     <div className="dm-cert-meta">
-                                        <span>{cert.issuer}</span>
+                                        <span>
+                                            <LinkedText text={cert.issuer} />
+                                        </span>
                                         <span>{cert.date}</span>
                                     </div>
                                     {cert.description && (
                                         <p style={{ fontSize: '13px', color: '#94A3B8', marginTop: '8px', marginBottom: 0 }}>
-                                            {cert.description}
+                                            <LinkedText text={cert.description} />
                                         </p>
                                     )}
                                     {cert.certificateImage && (

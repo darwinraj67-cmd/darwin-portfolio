@@ -1,6 +1,7 @@
 import React, { useRef, useState } from 'react';
 import Slider from 'react-slick';
 import ImagePreviewModal from '../ImagePreviewModal';
+import LinkedText from '../LinkedText';
 
 /**
  * Reusable single-box swipeable carousel showcase for project screenshots.
@@ -49,7 +50,9 @@ const ProjectCarousel = ({ id, sectionClassName = 'dm-section dm-section--alt', 
                 <div className="dm-section-header dm-section-header--center">
                     <span className="dm-eyebrow">{data.eyebrow}</span>
                     <h2>{data.heading}</h2>
-                    <p>{data.subheading}</p>
+                    <p>
+                        <LinkedText text={data.subheading} />
+                    </p>
                 </div>
 
                 {categories.length > 0 && (
@@ -131,8 +134,12 @@ const ProjectCarousel = ({ id, sectionClassName = 'dm-section dm-section--alt', 
                         <div className="dm-meta-box-footer">
                             <div className="dm-meta-box-info">
                                 <span className="dm-meta-platform">{currentItem.platform}</span>
-                                <h3>{currentItem.title}</h3>
-                                <p>{currentItem.description}</p>
+                                <h3>
+                                    <LinkedText text={currentItem.title} />
+                                </h3>
+                                <p>
+                                    <LinkedText text={currentItem.description} />
+                                </p>
                             </div>
 
                             {hasMultiple && (
