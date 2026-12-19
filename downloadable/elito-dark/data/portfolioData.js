@@ -292,6 +292,12 @@ export const credentialsData = {
             logo: 'images/brands/the-bakers-table.jpg',
             surface: 'light',
         },
+        {
+            id: 'brand-ottuner',
+            name: 'OTTUNER',
+            logo: 'images/brands/ottuner.png',
+            surface: 'dark',
+        },
     ],
 };
 
