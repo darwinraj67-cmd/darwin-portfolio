@@ -20,7 +20,7 @@ export const profileData = {
     brandSuffix: '.',
     brandLogo: 'images/logo.jpg',
     title: 'Digital Marketing Specialist',
-    availabilityBadge: 'Available for Full-Time Roles & Consulting',
+    availabilityBadge: '❄ Season’s Greetings • Available for Full-Time Roles & Consulting',
     headline: 'Turning Digital Strategies Into Real Business Growth.',
     intro:
         'I help businesses build a powerful online presence through SEO, Google Ads, Meta Ads, and data-driven marketing strategies. Combining creativity with performance analytics to increase visibility, attract the right audience, and deliver measurable results.',

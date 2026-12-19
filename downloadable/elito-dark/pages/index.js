@@ -1,5 +1,6 @@
 import React, { Fragment } from 'react';
 import About from '../components/about/about';
+import ChristmasEffects from '../components/ChristmasEffects/ChristmasEffects';
 import CommonHead from '../components/commonHead';
 import ContactArea from '../components/ContactArea';
 import ExprienceSec from '../components/Exprience/Exprience';
@@ -15,7 +16,8 @@ export default function Home() {
         <div id="scrool">
             <CommonHead />
             <Fragment>
-                <div className="br-app">
+                <div className="br-app dm-xmas-theme">
+                    <ChristmasEffects />
                     <Navbar />
                     <main>
                         <Hero />
