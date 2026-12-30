@@ -1694,119 +1694,119 @@ body,
 }
 
 /*------------------------------------------------------------------
-  Christmas Theme Overrides (Winter Evergreen + Crimson + Warm Gold)
+  New Year 2027 Theme Overrides (Midnight Indigo + Champagne Gold)
 -------------------------------------------------------------------*/
-.dm-xmas-theme {
-  --dm-bg: #070D0B;
-  --dm-surface: #0D1613;
-  --dm-surface-elevated: #121E1A;
+.dm-ny-theme {
+  --dm-bg: #070914;
+  --dm-surface: #0D1124;
+  --dm-surface-elevated: #141A33;
   --dm-border: rgba(255, 255, 255, 0.09);
-  --dm-border-hover: rgba(251, 191, 36, 0.48);
-  background-color: #070D0B !important;
+  --dm-border-hover: rgba(251, 191, 36, 0.52);
+  background-color: #070914 !important;
 
   .dm-section--alt {
-    background: linear-gradient(180deg, #0B1411 0%, #070D0B 100%);
+    background: linear-gradient(180deg, #0B0F20 0%, #070914 100%);
   }
 
   .dm-header {
-    background: rgba(7, 13, 11, 0.78);
+    background: rgba(7, 9, 20, 0.8);
 
     &.is-scrolled {
-      background: rgba(7, 13, 11, 0.94);
+      background: rgba(7, 9, 20, 0.94);
     }
 
     .dm-nav-links li a:after {
-      background: linear-gradient(90deg, #EF4444, #FBBF24);
+      background: linear-gradient(90deg, #FBBF24, #A78BFA);
     }
 
     .dm-nav-actions .dm-resume-btn:hover {
       border-color: rgba(251, 191, 36, 0.55);
-      background: rgba(239, 68, 68, 0.14);
-      color: #FBBF24 !important;
+      background: rgba(251, 191, 36, 0.14);
+      color: #FDE68A !important;
     }
   }
 
   .dm-brand {
     .dm-brand-mark {
-      border-color: rgba(251, 191, 36, 0.5);
-      box-shadow: 0 0 16px rgba(239, 68, 68, 0.22);
+      border-color: rgba(251, 191, 36, 0.52);
+      box-shadow: 0 0 18px rgba(251, 191, 36, 0.24);
     }
 
     span.accent-dot {
-      color: #EF4444;
+      color: #FBBF24;
     }
   }
 
   .dm-hero {
     background:
-      radial-gradient(circle at 16% 22%, rgba(16, 185, 129, 0.16) 0%, transparent 42%),
-      radial-gradient(circle at 84% 24%, rgba(239, 68, 68, 0.14) 0%, transparent 44%),
-      radial-gradient(circle at 52% 88%, rgba(251, 191, 36, 0.08) 0%, transparent 45%),
-      #070D0B;
+      radial-gradient(circle at 18% 20%, rgba(251, 191, 36, 0.14) 0%, transparent 42%),
+      radial-gradient(circle at 82% 24%, rgba(139, 92, 246, 0.16) 0%, transparent 44%),
+      radial-gradient(circle at 50% 88%, rgba(56, 189, 248, 0.09) 0%, transparent 45%),
+      #070914;
 
     .dm-hero-badge {
-      background: rgba(13, 22, 19, 0.92);
-      border-color: rgba(251, 191, 36, 0.35);
+      background: rgba(13, 17, 36, 0.92);
+      border-color: rgba(251, 191, 36, 0.38);
 
       .pulse-dot {
-        background: #EF4444;
-        box-shadow: 0 0 0 4px rgba(239, 68, 68, 0.22);
+        background: #FBBF24;
+        box-shadow: 0 0 0 4px rgba(251, 191, 36, 0.24);
       }
     }
 
     .dm-hero-role {
-      color: #FBBF24;
+      color: #FDE68A;
     }
 
     .dm-hero-headline span.gradient-text {
-      background: linear-gradient(120deg, #F8FAFC 15%, #FBBF24 55%, #F87171 100%);
+      background: linear-gradient(120deg, #F8FAFC 12%, #FDE68A 52%, #A78BFA 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
 
     .dm-portrait-frame {
-      background: linear-gradient(145deg, rgba(239, 68, 68, 0.35), rgba(251, 191, 36, 0.2), rgba(16, 185, 129, 0.22));
-      border-color: rgba(251, 191, 36, 0.3);
-      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.6), 0 0 42px -12px rgba(239, 68, 68, 0.28);
+      background: linear-gradient(145deg, rgba(251, 191, 36, 0.38), rgba(167, 139, 250, 0.24), rgba(56, 189, 248, 0.18));
+      border-color: rgba(251, 191, 36, 0.34);
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.62), 0 0 46px -12px rgba(251, 191, 36, 0.28);
     }
   }
 
   .dm-section-header .dm-eyebrow {
-    color: #FBBF24;
-    background: rgba(239, 68, 68, 0.14);
-    border-color: rgba(251, 191, 36, 0.32);
+    color: #FDE68A;
+    background: rgba(251, 191, 36, 0.12);
+    border-color: rgba(251, 191, 36, 0.34);
   }
 
   .dm-btn-primary {
-    color: #FFFFFF !important;
-    background: linear-gradient(135deg, #EF4444 0%, #B91C1C 100%);
-    border-color: rgba(251, 191, 36, 0.48);
-    box-shadow: 0 10px 28px -10px rgba(239, 68, 68, 0.6);
+    color: #090D1A !important;
+    background: linear-gradient(135deg, #FDE68A 0%, #F59E0B 100%);
+    border-color: rgba(253, 230, 138, 0.65);
+    box-shadow: 0 10px 28px -10px rgba(245, 158, 11, 0.6);
 
     &:hover {
-      box-shadow: 0 16px 34px -10px rgba(239, 68, 68, 0.72);
+      box-shadow: 0 16px 34px -10px rgba(251, 191, 36, 0.72);
     }
   }
 
   .dm-filter-bar .dm-filter-btn.active {
-    background: linear-gradient(135deg, #EF4444 0%, #DC2626 100%);
-    border-color: rgba(251, 191, 36, 0.5);
-    color: #FFFFFF;
+    background: linear-gradient(135deg, #FBBF24 0%, #D97706 100%);
+    border-color: rgba(253, 230, 138, 0.55);
+    color: #090D1A;
   }
 
   .dm-meta-tag-pill {
-    background: rgba(239, 68, 68, 0.14);
-    border-color: rgba(251, 191, 36, 0.35);
-    color: #FBBF24;
+    background: rgba(167, 139, 250, 0.14);
+    border-color: rgba(251, 191, 36, 0.36);
+    color: #FDE68A;
   }
 
   .dm-meta-dot.active {
-    background: #EF4444;
+    background: #FBBF24;
   }
 
   .dm-footer {
-    background: #050908;
+    background: #050710;
 
     .dm-footer-nav li a:hover {
       color: #FBBF24;
@@ -1814,8 +1814,8 @@ body,
   }
 }
 
-/* Navbar Christmas Fairy Lights */
-.xmas-lights-bar {
+/* Navbar New Year Gala Shimmer Bar */
+.ny-shimmer-bar {
   position: fixed;
   top: 78px;
   left: 0;
@@ -1827,39 +1827,39 @@ body,
   pointer-events: none;
   z-index: 998;
   overflow: hidden;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-top: 1px solid rgba(251, 191, 36, 0.18);
 }
 
-.xmas-bulb {
-  width: 7px;
-  height: 10px;
-  border-radius: 50% 50% 55% 55%;
-  margin-top: 2px;
-  animation: xmasTwinkle 2.2s ease-in-out infinite;
-
-  &--red {
-    background: #EF4444;
-    box-shadow: 0 0 8px 2px rgba(239, 68, 68, 0.7);
-  }
+.ny-spark {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  margin-top: 4px;
+  animation: nySparkleTwinkle 2s ease-in-out infinite;
 
   &--gold {
     background: #FBBF24;
-    box-shadow: 0 0 8px 2px rgba(251, 191, 36, 0.7);
+    box-shadow: 0 0 9px 2px rgba(251, 191, 36, 0.78);
   }
 
-  &--green {
-    background: #34D399;
-    box-shadow: 0 0 8px 2px rgba(52, 211, 153, 0.7);
+  &--silver {
+    background: #E2E8F0;
+    box-shadow: 0 0 8px 2px rgba(226, 232, 240, 0.68);
   }
 
-  &--ice {
+  &--violet {
+    background: #A78BFA;
+    box-shadow: 0 0 8px 2px rgba(167, 139, 250, 0.72);
+  }
+
+  &--cyan {
     background: #38BDF8;
     box-shadow: 0 0 8px 2px rgba(56, 189, 248, 0.7);
   }
 }
 
-/* Ambient Snowfall Overlay */
-.xmas-snow-layer {
+/* Ambient Golden Confetti / Sparkle Overlay */
+.ny-confetti-layer {
   position: fixed;
   inset: 0;
   pointer-events: none;
@@ -1867,47 +1867,65 @@ body,
   overflow: hidden;
 }
 
-.xmas-snowflake {
+.ny-particle {
   position: absolute;
-  top: -12px;
-  border-radius: 50%;
-  background: radial-gradient(circle, #FFFFFF 0%, rgba(226, 232, 240, 0.6) 100%);
-  box-shadow: 0 0 6px rgba(255, 255, 255, 0.55);
-  animation-name: xmasSnowFall;
+  bottom: -14px;
+  border-radius: 2px;
+  animation-name: nySparkleRise;
   animation-timing-function: linear;
   animation-iteration-count: infinite;
+
+  &--gold {
+    background: linear-gradient(135deg, #FEF08A, #F59E0B);
+    box-shadow: 0 0 8px rgba(251, 191, 36, 0.7);
+  }
+
+  &--silver {
+    background: linear-gradient(135deg, #FFFFFF, #CBD5E1);
+    box-shadow: 0 0 6px rgba(248, 250, 252, 0.6);
+  }
+
+  &--violet {
+    background: linear-gradient(135deg, #DDD6FE, #8B5CF6);
+    box-shadow: 0 0 8px rgba(167, 139, 250, 0.65);
+  }
+
+  &--cyan {
+    background: linear-gradient(135deg, #BAE6FD, #38BDF8);
+    box-shadow: 0 0 7px rgba(56, 189, 248, 0.6);
+  }
 }
 
-@keyframes xmasTwinkle {
+@keyframes nySparkleTwinkle {
   0%, 100% {
     opacity: 0.95;
-    transform: scale(1);
+    transform: scale(1.1);
   }
   50% {
-    opacity: 0.42;
-    transform: scale(0.86);
+    opacity: 0.3;
+    transform: scale(0.7);
   }
 }
 
-@keyframes xmasSnowFall {
+@keyframes nySparkleRise {
   0% {
-    transform: translate3d(0, -16px, 0);
+    transform: translate3d(0, 16px, 0) rotate(0deg);
   }
   50% {
-    transform: translate3d(18px, 50vh, 0);
+    transform: translate3d(16px, -50vh, 0) rotate(180deg);
   }
   100% {
-    transform: translate3d(-12px, 105vh, 0);
+    transform: translate3d(-12px, -108vh, 0) rotate(360deg);
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .xmas-bulb,
-  .xmas-snowflake {
+  .ny-spark,
+  .ny-particle {
     animation: none;
   }
 
-  .xmas-snow-layer {
+  .ny-confetti-layer {
     display: none;
   }
 }
